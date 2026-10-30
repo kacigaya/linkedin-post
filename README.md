@@ -139,4 +139,4 @@ LinkedIn, and the exported image is not a real post.
 
 ## License
 
-AGPL-3.0-or-later. See [LICENSE](LICENSE).
+Copyright (c) 2026 Gaya KACI. AGPL-3.0-or-later. See [LICENSE](LICENSE).
